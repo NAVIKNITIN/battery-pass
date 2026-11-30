@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Battery Pass — Cycles, health, and who owned it</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header>
+    <p class="kicker">EV / climate</p>
+    <h1>Battery Pass</h1>
+    <p class="tagline">Cycles, health, and who owned it</p>
+  </header>
+  <main>
+    <section class="hero">
+      <p>Battery history will be a market in India EV boom.</p>
+      <label>Log 412 cycles 91% health</label>
+      <form id="go">
+        <input id="note" placeholder="Type or pick a sample…" autocomplete="off" />
+        <button type="submit">Do it</button>
+      </form>
+      <div class="samples"><button class="chip" data-sample="412 cycles">412 cycles</button><button class="chip" data-sample="SOH 91%">SOH 91%</button><button class="chip" data-sample="2 owners">2 owners</button></div>
+    </section>
+    <section>
+      <h2>In this starter</h2>
+      <ul><li>Cycles</li><li>SOH</li><li>Owners</li></ul>
+    </section>
+    <section>
+      <h2>Activity</h2>
+      <ol id="log"></ol>
+    </section>
+  </main>
+  <footer>
+    <a href="../../CATALOG.md">All 2026 apps</a>
+    · local demo, data stays in this browser
+  </footer>
+  <script src="./app.js"></script>
+</body>
+</html>

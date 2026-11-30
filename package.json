@@ -1,0 +1,8 @@
+{
+  "name": "battery-pass",
+  "private": true,
+  "description": "Cycles, health, and who owned it",
+  "scripts": {
+    "start": "python3 -m http.server 4173"
+  }
+}
